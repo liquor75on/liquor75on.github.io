@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妃射不可首页_古装宫廷短剧_权谋情感剧集</title>
+<meta name="description" content="妃射不可首页是一个专注古装宫廷短剧的内容品牌，收录宫斗权谋、嫔妃成长、帝王情感与朝堂暗线等具体剧集条目，提供分集更新、人物关系解析、观剧顺序指南和社区讨论，适合喜欢短剧与宫廷题材的观众追更与挑选。">
+<meta name="keywords" content="古装短剧,宫斗权谋,嫔妃成长,帝王情感,分集更新">
+<style>
+:root{
+  --ink:#1c1420;
+  --ink-soft:#3a2f3f;
+  --muted:#6f6377;
+  --line:#e3d9e6;
+  --line-strong:#cdbdd2;
+  --bg:#faf6f8;
+  --panel:#ffffff;
+  --panel-2:#f4edf3;
+  --brand:#7b1e3f;
+  --brand-deep:#57122b;
+  --brand-2:#b23a63;
+  --gold:#b98a2f;
+  --gold-soft:#f3e6c8;
+  --ok:#2f6b4f;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 2px 10px rgba(60,20,45,.07);
+  --shadow-lg:0 12px 34px rgba(60,20,45,.13);
+  --maxw:1320px;
+  --stick-h:104px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--stick-h) + 12px)}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);
+  line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0;color:var(--ink)}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:1.2em}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+
+/* ============ 吸顶公告条 + 页头 ============ */
+.stick-wrap{position:sticky;top:0;z-index:60}
+.notice{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand) 55%,#8f2b4f);
+  color:#fdf4f7;font-size:13.5px;
+}
+.notice-inner{
+  max-width:var(--maxw);margin:0 auto;padding:7px 20px;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+}
+.notice b{color:#ffe6a8;font-weight:700}
+.notice .live-dot{
+  width:8px;height:8px;border-radius:50%;background:#ffd36b;display:inline-block;
+  box-shadow:0 0 0 0 rgba(255,211,107,.7);animation:pulse 2.2s infinite;flex:none;
+}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,211,107,.65)}70%{box-shadow:0 0 0 8px rgba(255,211,107,0)}100%{box-shadow:0 0 0 0 rgba(255,211,107,0)}}
+.notice a{color:#ffe6a8;text-decoration:underline;text-underline-offset:2px}
+
+.site-head{
+  background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(0,0,0,.02);
+}
+.head-inner{
+  max-width:var(--maxw);margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:22px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{width:42px;height:42px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text .cn{font-size:19px;font-weight:800;letter-spacing:.5px;color:var(--brand-deep)}
+.brand-text .en{font-size:10.5px;letter-spacing:2.4px;color:var(--muted);text-transform:uppercase}
+.head-nav{display:flex;gap:4px;flex-wrap:wrap;flex:1 1 auto}
+.head-nav a{
+  font-size:14px;color:var(--ink-soft);padding:6px 11px;border-radius:20px;
+  text-decoration:none;white-space:nowrap;
+}
+.head-nav a:hover{background:var(--panel-2);color:var(--brand);text-decoration:none}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:186px;padding:8px 12px 8px 32px;border:1px solid var(--line-strong);
+  border-radius:20px;font-size:13.5px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(178,58,99,.15)}
+.search-box svg{position:absolute;left:10px;width:15px;height:15px;stroke:var(--muted);fill:none;stroke-width:2}
+.btn-sub{
+  background:var(--brand);color:#fff;border:none;border-radius:20px;
+  padding:8px 18px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap;
+}
+.btn-sub:hover{background:var(--brand-deep)}
+.search-feedback{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px 10px;font-size:13.5px;color:var(--brand);
+}
+.search-feedback:empty{display:none}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 82% -12%,rgba(185,138,47,.18),transparent 62%),
+    radial-gradient(700px 340px at 8% 110%,rgba(123,30,63,.14),transparent 60%),
+    linear-gradient(160deg,#fffaf7 0%,#f8eff4 48%,#f3e9f1 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:44px 20px 40px;
+  display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:40px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:1.6px;
+  color:var(--brand);background:#fff;border:1px solid var(--line-strong);
+  padding:5px 13px;border-radius:20px;margin-bottom:16px;font-weight:600;
+}
+.hero h1{
+  font-size:clamp(30px,4.4vw,50px);font-weight:900;letter-spacing:1px;
+  color:var(--brand-deep);margin-bottom:14px;
+}
+.hero h1 .accent{color:var(--gold);}
+.hero-lead{font-size:16.5px;color:var(--ink-soft);max-width:560px;margin-bottom:22px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn-primary,.btn-ghost{
+  display:inline-block;padding:11px 24px;border-radius:26px;font-size:15px;font-weight:700;
+  text-decoration:none;border:1.5px solid transparent;transition:.16s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(123,30,63,.28)}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{border-color:var(--brand);color:var(--brand);background:#fff}
+.btn-ghost:hover{background:var(--panel-2);text-decoration:none}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;border-top:1px dashed var(--line-strong);padding-top:18px}
+.hero-stats div{font-size:13px;color:var(--muted)}
+.hero-stats strong{display:block;font-size:22px;color:var(--brand-deep);font-weight:800;line-height:1.2}
+
+/* 首屏视觉：原创 SVG 宫廷屏风 + 榜单卡 */
+.hero-visual{position:relative;min-height:340px}
+.hero-visual svg{width:100%;height:auto;display:block;filter:drop-shadow(0 16px 30px rgba(87,18,43,.16))}
+.float-card{
+  position:absolute;background:#fff;border:1px solid var(--line);border-radius:12px;
+  box-shadow:var(--shadow-lg);padding:11px 14px;font-size:12.5px;line-height:1.5;
+}
+.float-card .k{color:var(--muted);font-size:11px;letter-spacing:1px}
+.float-card .v{font-weight:800;color:var(--brand-deep);font-size:14px}
+.fc-1{top:6%;right:-4%;}
+.fc-2{bottom:8%;left:-4%;}
+.fc-3{bottom:38%;right:-6%;background:var(--brand-deep);border-color:var(--brand-deep);color:#ffe6a8}
+.fc-3 .k{color:#f0c7d6}
+.fc-3 .v{color:#fff}
+
+/* ============ 布局：三栏门户 ============ */
+.layout{
+  max-width:var(--maxw);margin:0 auto;padding:30px 20px 10px;
+  display:grid;grid-template-columns:178px minmax(0,1fr) 244px;gap:26px;align-items:start;
+}
+.col-left,.col-right{position:sticky;top:calc(var(--stick-h) + 14px);align-self:start}
+aside{font-size:14px}
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 14px 12px;margin-bottom:16px;box-shadow:var(--shadow);
+}
+.side-card h2,.side-card h3{
+  font-size:13px;letter-spacing:1.4px;color:var(--muted);text-transform:uppercase;
+  margin:0 0 10px;font-weight:700;display:flex;align-items:center;gap:6px;
+}
+.side-card h2::before,.side-card h3::before{
+  content:"";width:4px;height:13px;background:var(--gold);border-radius:2px;display:inline-block;
+}
+.channel-list{list-style:none;margin:0;padding:0}
+.channel-list li{margin:0}
+.channel-list a{
+  display:flex;justify-content:space-between;align-items:center;gap:6px;
+  padding:7px 9px;border-radius:8px;color:var(--ink-soft);text-decoration:none;font-size:13.5px;
+}
+.channel-list a:hover{background:var(--panel-2);color:var(--brand);text-decoration:none}
+.channel-list .cnt{font-size:11.5px;color:var(--muted);background:var(--panel-2);border-radius:10px;padding:1px 7px;flex:none}
+.channel-list a:hover .cnt{background:#fff}
+.rank-list{list-style:none;counter-reset:rk;margin:0;padding:0}
+.rank-list li{
+  counter-increment:rk;display:flex;gap:9px;padding:7px 0;border-bottom:1px dashed var(--line);
+  font-size:13.5px;align-items:baseline;
+}
+.rank-list li:last-child{border-bottom:none}
+.rank-list li::before{
+  content:counter(rk);font-weight:800;font-size:12px;color:#fff;background:var(--brand);
+  min-width:19px;height:19px;border-radius:5px;display:inline-flex;align-items:center;justify-content:center;flex:none;
+  transform:translateY(1px);
+}
+.rank-list li:nth-child(n+4)::before{background:var(--line-strong);color:var(--ink-soft)}
+.rank-list a{color:var(--ink-soft);text-decoration:none;flex:1}
+.rank-list a:hover{color:var(--brand);text-decoration:underline}
+.rank-list .hot{font-size:11px;color:var(--gold);font-weight:700;flex:none}
+.update-stream{list-style:none;margin:0;padding:0;font-size:13px}
+.update-stream li{padding:8px 0;border-bottom:1px dashed var(--line);line-height:1.55}
+.update-stream li:last-child{border-bottom:none}
+.update-stream .t{font-weight:700;color:var(--ink);display:block}
+.update-stream .m{color:var(--muted);font-size:12.5px}
+
+/* ============ 主内容通用 ============ */
+main{min-width:0}
+.section{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 24px 22px;margin-bottom:22px;box-shadow:var(--shadow);
+}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.sec-head h2{
+  font-size:21px;font-weight:800;color:var(--brand-deep);letter-spacing:.3px;
+  display:flex;align-items:center;gap:9px;
+}
+.sec-head h2::before{content:"";width:5px;height:20px;border-radius:3px;background:linear-gradient(180deg,var(--brand-2),var(--brand-deep))}
+.sec-head .sub{font-size:13px;color:var(--muted);margin-top:2px}
+.sec-head .more{font-size:13px;color:var(--brand);white-space:nowrap}
+.tag{
+  display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:20px;
+  background:var(--panel-2);color:var(--brand);border:1px solid var(--line);line-height:1.7;
+  white-space:nowrap;
+}
+.tag.gold{background:var(--gold-soft);border-color:#e8d3a2;color:#8a6417}
+.tag.dark{background:var(--brand-deep);color:#f7e6ef;border-color:var(--brand-deep)}
+
+/* 概览 */
+.intro-copy{font-size:15.3px;color:var(--ink-soft)}
+.intro-copy strong{color:var(--brand-deep)}
+.intro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:16px}
+.intro-item{
+  background:var(--panel-2);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:12px 14px;font-size:13.2px;line-height:1.65;
+}
+.intro-item b{display:block;color:var(--brand-deep);font-size:13.6px;margin-bottom:3px}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:16px}
+.card{
+  border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;background:#fff;
+  display:flex;flex-direction:column;transition:.16s;
+}
+.card:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px);border-color:var(--line-strong)}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .thumb .badge{
+  position:absolute;top:8px;left:8px;background:rgba(87,18,43,.88);color:#ffe6a8;
+  font-size:11px;padding:2px 8px;border-radius:12px;font-weight:700;
+}
+.card-body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card-body h3{font-size:15.3px;font-weight:800;color:var(--ink)}
+.card-body h3 a{color:inherit;text-decoration:none}
+.card-body h3 a:hover{color:var(--brand)}
+.card-tags{display:flex;flex-wrap:wrap;gap:5px}
+.card-desc{font-size:12.9px;color:var(--muted);line-height:1.62;margin:0}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);margin-top:auto;padding-top:6px;border-top:1px dashed var(--line)}
+.card-meta .score{color:var(--gold);font-weight:800}
+
+/* 最新更新列表 */
+.upd-list{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.upd-list li{
+  display:grid;grid-template-columns:60px minmax(0,1fr) auto;gap:12px;align-items:baseline;
+  padding:9px 6px;border-bottom:1px dashed var(--line);font-size:14px;
+}
+.upd-list li:last-child{border-bottom:none}
+.upd-list .time{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.upd-list .name{font-weight:700;color:var(--ink)}
+.upd-list .name a{color:inherit;text-decoration:none}
+.upd-list .name a:hover{color:var(--brand);text-decoration:underline}
+.upd-list .note{color:var(--muted);font-size:13px}
+.upd-list .pill{font-size:11.5px;color:var(--brand);background:var(--panel-2);border:1px solid var(--line);border-radius:20px;padding:1px 9px;flex:none}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:11px}
+.cat-item{
+  display:flex;flex-direction:column;gap:3px;padding:12px 14px;border-radius:var(--radius-sm);
+  border:1px solid var(--line);background:linear-gradient(150deg,#fff,var(--panel-2));
+  text-decoration:none;color:var(--ink);
+}
+.cat-item:hover{border-color:var(--brand-2);text-decoration:none;box-shadow:var(--shadow)}
+.cat-item b{font-size:14.4px;color:var(--brand-deep)}
+.cat-item span{font-size:12.2px;color:var(--muted)}
+
+/* 深度解析 */
+.deep h3{font-size:16.6px;color:var(--brand-deep);margin:18px 0 8px;padding-left:11px;border-left:3px solid var(--gold)}
+.deep h3:first-of-type{margin-top:4px}
+.deep p{font-size:15px;color:var(--ink-soft)}
+.deep ul{font-size:14.6px;color:var(--ink-soft)}
+.deep li{margin-bottom:5px}
+.deep .hl{background:linear-gradient(transparent 62%,var(--gold-soft) 62%);font-weight:700;color:var(--ink)}
+
+/* 体验指南 步骤 */
+.steps{counter-reset:st;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{
+  counter-increment:st;position:relative;padding:13px 16px 13px 56px;
+  background:var(--panel-2);border:1px solid var(--line);border-radius:var(--radius-sm);
+  font-size:14.4px;color:var(--ink-soft);
+}
+.steps li::before{
+  content:counter(st);position:absolute;left:14px;top:13px;width:28px;height:28px;
+  background:var(--brand);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:14px;
+}
+.steps li b{color:var(--brand-deep)}
+
+/* FAQ */
+.faq details{
+  border:1px solid var(--line);border-radius:var(--radius-sm);margin-bottom:9px;
+  background:#fff;overflow:hidden;
+}
+.faq details[open]{border-color:var(--line-strong);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:12px 16px;font-size:14.8px;font-weight:700;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:19px;font-weight:700;line-height:1;flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq summary:hover{background:var(--panel-2)}
+.faq .ans{padding:0 16px 14px;font-size:14.2px;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px}
+
+/* 评论 */
+.cmt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:12px}
+.cmt{
+  border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px 14px;background:#fff;font-size:13.4px;
+}
+.cmt-head{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;
+  font-size:12.5px;font-weight:800;color:#fff;background:var(--brand);
+}
+.avatar.a2{background:#2f6b4f}.avatar.a3{background:#b98a2f}.avatar.a4{background:#3f4e8f}
+.avatar.a5{background:#8f2b4f}.avatar.a6{background:#4a6b6b}
+.cmt-head .nick{font-weight:700;color:var(--ink);font-size:13.2px}
+.cmt-head .when{margin-left:auto;font-size:11.5px;color:var(--muted);flex:none}
+.cmt p{margin:0;color:var(--ink-soft);line-height:1.66}
+.cmt .quote{color:var(--brand);font-weight:700}
+
+/* 资讯 */
+.news-list{display:grid;gap:14px}
+.news-item{display:grid;grid-template-columns:150px minmax(0,1fr);gap:15px;align-items:start}
+.news-item img{width:100%;height:96px;object-fit:cover;border-radius:var(--radius-sm);border:1px solid var(--line)}
+.news-item h3{font-size:15.4px;color:var(--ink);margin-bottom:4px}
+.news-item h3 a{color:inherit;text-decoration:none}
+.news-item h3 a:hover{color:var(--brand);text-decoration:underline}
+.news-item .date{font-size:12px;color:var(--muted);margin-bottom:3px}
+.news-item p{font-size:13.4px;color:var(--muted);margin:0}
+
+/* 相关推荐 标签 */
+.rec-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rec-tags a{
+  display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:22px;
+  border:1px solid var(--line-strong);background:#fff;font-size:13.4px;color:var(--ink-soft);text-decoration:none;
+}
+.rec-tags a:hover{border-color:var(--brand);color:var(--brand);background:var(--panel-2);text-decoration:none}
+.rec-tags a .n{font-size:11.5px;color:var(--muted)}
+
+/* 时间线 + 榜单双栏 */
+.duo{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:16px}
+.timeline{list-style:none;margin:0;padding:0 0 0 16px;border-left:2px solid var(--line-strong)}
+.timeline li{position:relative;padding:0 0 15px 14px;font-size:13.6px}
+.timeline li::before{
+  content:"";position:absolute;left:-23px;top:6px;width:10px;height:10px;border-radius:50%;
+  background:#fff;border:2.5px solid var(--brand-2);
+}
+.timeline .d{font-size:12px;color:var(--gold);font-weight:800;letter-spacing:.4px}
+.timeline b{display:block;color:var(--ink);font-size:14px}
+.timeline span{color:var(--muted)}
+.board{list-style:none;margin:0;padding:0}
+.board li{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line);font-size:13.8px}
+.board li:last-child{border-bottom:none}
+.board .no{width:22px;height:22px;border-radius:6px;background:var(--panel-2);color:var(--brand-deep);font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;flex:none}
+.board li:nth-child(1) .no{background:var(--gold);color:#fff}
+.board li:nth-child(2) .no{background:var(--brand);color:#fff}
+.board li:nth-child(3) .no{background:var(--brand-2);color:#fff}
+.board .nm{flex:1;color:var(--ink);font-weight:600}
+.board .sc{font-size:12px;color:var(--gold);font-weight:800;flex:none}
+
+/* ============ 页尾 ============ */
+.site-foot{background:var(--brand-deep);color:#e8d3dd;margin-top:26px;padding:38px 20px 22px}
+.foot-inner{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px}
+.foot-brand .fb-name{font-size:19px;font-weight:800;color:#fff;letter-spacing:.6px;margin-bottom:8px}
+.foot-brand p{font-size:13.2px;color:#d3b8c4;line-height:1.7;margin:0 0 10px}
+.foot-col h4{font-size:13px;color:#ffe6a8;letter-spacing:1.4px;margin:0 0 10px;font-weight:700}
+.foot-col ul{list-style:none;margin:0;padding:0}
+.foot-col li{margin-bottom:6px}
+.foot-col a{font-size:13px;color:#dcc3ce;text-decoration:none}
+.foot-col a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{
+  max-width:var(--maxw);margin:24px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.13);
+  font-size:12px;color:#b79aa8;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+
+/* ============ 响应式 ============ */
+@media (max-width:1100px){
+  .layout{grid-template-columns:168px minmax(0,1fr);}
+  .col-right{display:none}
+  .foot-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:1024px){
+  :root{--stick-h:150px}
+  .hero-inner{grid-template-columns:1fr;gap:26px}
+  .hero-visual{max-width:520px;margin:0 auto;width:100%}
+  .fc-1,.fc-3{right:0}
+  .fc-2{left:0}
+  .duo{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr}
+  .col-left{position:static}
+  .channel-list{display:flex;flex-wrap:wrap;gap:6px}
+  .channel-list a{padding:5px 11px;border:1px solid var(--line);border-radius:20px;font-size:13px}
+  .channel-list .cnt{display:none}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{height:150px}
+}
+@media (max-width:740px){
+  :root{--stick-h:132px}
+  body{font-size:15.4px}
+  .head-inner{padding:10px 14px;gap:10px}
+  .brand-text .cn{font-size:17px}
+  .head-nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}
+  .head-nav a{font-size:13px;padding:5px 9px}
+  .search-box input{width:132px}
+  .btn-sub{padding:7px 13px;font-size:13px}
+  .layout{padding:18px 14px 6px}
+  .section{padding:18px 15px 17px}
+  .hero-inner{padding:28px 14px 28px}
+  .hero-stats{gap:16px}
+  .float-card{position:static;margin-top:10px;display:inline-block}
+  .hero-visual{min-height:0}
+  .upd-list li{grid-template-columns:1fr;gap:2px}
+  .upd-list .pill{justify-self:start}
+  .foot-inner{grid-template-columns:1fr}
+  .notice-inner{font-size:12.5px;padding:6px 14px}
+  .card-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="stick-wrap">
+  <div class="notice" role="region" aria-label="站内更新公告">
+    <div class="notice-inner">
+      <span class="live-dot" aria-hidden="true"></span>
+      <span><b>本周新增 14 集</b>《凤印薄》第 9—12 集上线 · 《冷宫棋局》人物档案解封 2 卷</span>
+      <span aria-hidden="true">|</span>
+      <a href="#updates">查看全部更新</a>
+      <span aria-hidden="true">·</span>
+      <span>冬季档 6 部宫廷短剧已定档</span>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="brand" href="#top" aria-label="妃射不可首页 品牌首页">
+        <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="妃射不可首页 图形标志：宫门与箭矢">
+          <defs>
+            <linearGradient id="bmG" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#b23a63"/>
+              <stop offset="1" stop-color="#57122b"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#bmG)"/>
+          <path d="M12 38V18l12-7 12 7v20" fill="none" stroke="#f7e6ef" stroke-width="2.6" stroke-linejoin="round"/>
+          <path d="M18 38V26h12v12" fill="none" stroke="#ffe6a8" stroke-width="2.2"/>
+          <path d="M24 12v14M20 18l4-4 4 4" fill="none" stroke="#ffe6a8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24" cy="30" r="2.4" fill="#ffe6a8"/>
+        </svg>
+        <span class="brand-text">
+          <span class="cn">妃射不可首页</span>
+          <span class="en">PALACE SHORT DRAMA</span>
+        </span>
+      </a>
+
+      <nav class="head-nav" aria-label="主导航">
+        <a href="#overview">题材概览</a>
+        <a href="#featured">精选剧集</a>
+        <a href="#updates">分集更新</a>
+        <a href="#categories">分类入口</a>
+        <a href="#deepdive">深度解析</a>
+        <a href="#guide">观剧指南</a>
+        <a href="#faq">常见问答</a>
+        <a href="#comments">观众评论</a>
+      </nav>
+
+      <div class="head-tools">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input id="siteSearch" type="search" placeholder="搜剧名 / 类型" aria-label="站内搜索剧集条目">
+        </div>
+        <button class="btn-sub" type="button" id="subBtn">追更订阅</button>
+      </div>
+    </div>
+    <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+  </header>
+</div>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-eyebrow">古装宫廷短剧 · 每日更新</span>
+      <h1>妃射不可首页</h1>
+      <p class="hero-lead">以嫔妃成长与宫廷权谋为主线的短剧内容站，收录《凤印薄》《冷宫棋局》《御膳房密诏》等具体剧集，按集更新、附人物关系解析与观剧顺序建议，适合追更宫廷题材短剧的观众按需挑剧。</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#featured">看本周精选剧集</a>
+        <a class="btn-ghost" href="#updates">今日更新 12 条</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>168</strong>在库剧集</div>
+        <div><strong>2,340</strong>分集条目</div>
+        <div><strong>日更 12</strong>更新节奏</div>
+        <div><strong>4.6</strong>社区均分</div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="false">
+      <svg viewBox="0 0 520 380" role="img" aria-label="宫廷屏风与剧集卷轴视觉构图">
+        <defs>
+          <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fff7f2"/>
+            <stop offset="1" stop-color="#f1e3ec"/>
+          </linearGradient>
+          <linearGradient id="door" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#7b1e3f"/>
+            <stop offset="1" stop-color="#4a1024"/>
+          </linearGradient>
+        </defs>
+        <rect x="14" y="18" width="492" height="344" rx="20" fill="url(#scr)" stroke="#e0d0dd" stroke-width="1.5"/>
+        <path d="M14 96h492" stroke="#e8d6e2" stroke-width="1.5"/>
+        <path d="M14 300h492" stroke="#e8d6e2" stroke-width="1.5"/>
+        <!-- 宫门 -->
+        <path d="M170 300V138l90-46 90 46v162z" fill="url(#door)"/>
+        <path d="M170 300V138l90-46 90 46v162" fill="none" stroke="#b98a2f" stroke-width="3"/>
+        <rect x="232" y="196" width="56" height="104" rx="28" fill="#f3e6c8" opacity=".92"/>
+        <path d="M232 300V196a28 28 0 0156 0v104" fill="none" stroke="#b98a2f" stroke-width="2.6"/>
+        <circle cx="260" cy="222" r="9" fill="#7b1e3f"/>
+        <!-- 灯笼 -->
+        <g stroke="#b98a2f" stroke-width="2" fill="none">
+          <path d="M132 118v22"/><path d="M388 118v22"/>
+        </g>
+        <ellipse cx="132" cy="152" rx="17" ry="21" fill="#b23a63" opacity=".9"/>
+        <ellipse cx="388" cy="152" rx="17" ry="21" fill="#b23a63" opacity=".9"/>
+        <path d="M115 152h34M132 131v42" stroke="#ffe6a8" stroke-width="1.6" fill="none"/>
+        <path d="M371 152h34M388 131v42" stroke="#ffe6a8" stroke-width="1.6" fill="none"/>
+        <!-- 卷轴 -->
+        <g>
+          <rect x="46" y="150" width="76" height="126" rx="7" fill="#fff" stroke="#cdbdd2" stroke-width="1.6"/>
+          <rect x="56" y="162" width="56" height="9" rx="4" fill="#b98a2f" opacity=".8"/>
+          <rect x="56" y="180" width="42" height="6" rx="3" fill="#cdbdd2"/>
+          <rect x="56" y="193" width="52" height="6" rx="3" fill="#cdbdd2"/>
+          <rect x="56" y="206" width="36" height="6" rx="3" fill="#cdbdd2"/>
+          <rect x="56" y="226" width="56" height="30" rx="5" fill="#f4edf3"/>
+          <path d="M64 241h40" stroke="#b23a63" stroke-width="2.4" stroke-linecap="round"/>
+        </g>
+        <g>
+          <rect x="398" y="150" width="76" height="126" rx="7" fill="#fff" stroke="#cdbdd2" stroke-width="1.6"/>
+          <rect x="408" y="162" width="56" height="9" rx="4" fill="#7b1e3f" opacity=".8"/>
+          <rect x="408" y="180" width="46" height="6" rx="3" fill="#cdbdd2"/>
+          <rect x="408" y="193" width="34" height="6" rx="3" fill="#cdbdd2"/>
+          <rect x="408" y="206" width="50" height="6" rx="3" fill="#cdbdd2"/>
+          <circle cx="436" cy="240" r="14" fill="#f3e6c8"/>
+          <path d="M430 240l4 4 8-9" stroke="#7b1e3f" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <!-- 箭矢装饰 -->
+        <g stroke="#b23a63" stroke-width="2.4" fill="none" stroke-linecap="round">
+          <path d="M92 330h336"/>
+          <path d="M400 330l-12-6M400 330l-12 6"/>
+        </g>
+      </svg>
+      <div class="float-card fc-1">
+        <div class="k">今日更新</div>
+        <div class="v">《凤印薄》第 12 集</div>
+      </div>
+      <div class="float-card fc-2">
+        <div class="k">社区评分</div>
+        <div class="v">《冷宫棋局》4.8</div>
+      </div>
+      <div class="float-card fc-3">
+        <div class="k">新档期</div>
+        <div class="v">冬季 6 部定档</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="layout" id="mainLayout">
+
+  <!-- 左栏：频道索引 -->
+  <aside class="col-left" aria-label="频道索引">
+    <div class="side-card">
+      <h2>频道索引</h2>
+      <ul class="channel-list">
+        <li><a href="#featured">宫斗权谋 <span class="cnt">42</span></a></li>
+        <li><a href="#featured">嫔妃成长 <span class="cnt">36</span></a></li>
+        <li><a href="#featured">帝王情感 <span class="cnt">28</span></a></li>
+        <li><a href="#featured">朝堂暗线 <span class="cnt">24</span></a></li>
+        <li><a href="#featured">复仇逆袭 <span class="cnt">31</span></a></li>
+        <li><a href="#featured">宅斗家事 <span class="cnt">19</span></a></li>
+        <li><a href="#featured">古装悬案 <span class="cnt">17</span></a></li>
+        <li><a href="#featured">甜宠宫廷 <span class="cnt">22</span></a></li>
+        <li><a href="#categories">人物档案 <span class="cnt">86</span></a></li>
+        <li><a href="#deepdive">剧评解析 <span class="cnt">54</span></a></li>
+      </ul>
+    </div>
+    <div class="side-card">
+      <h3>更新节奏</h3>
+      <ul class="update-stream">
+        <li><span class="t">周一 / 周四</span><span class="m">主力剧集双更</span></li>
+        <li><span class="t">周二 / 周五</span><span class="m">新剧首播集</span></li>
+        <li><span class="t">周六</span><span class="m">人物档案解封</span></li>
+        <li><span class="t">周日</span><span class="m">本周剧评汇总</span></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- 中栏：主内容 -->
+  <main>
+
+    <!-- 1. 题材概览 -->
+    <section class="section" id="overview">
+      <div class="sec-head">
+        <div>
+          <h2>古装宫廷短剧题材概览</h2>
+          <div class="sub">从宫斗权谋到甜宠宫廷，先弄清方向再挑剧</div>
+        </div>
+      </div>
+      <div class="intro-copy">
+        <p>宫廷短剧通常以每集 6—12 分钟的篇幅推进，主线集中在后宫位份争夺、皇权与家族的角力、以及人物的身份反转。妃射不可首页收录的方向大致分为四类：以<strong>宫斗权谋</strong>为核心的《冷宫棋局》式多线博弈；以<strong>嫔妃成长</strong>为主轴的进阶叙事，如《凤印薄》从答应一路走到贵妃；以<strong>帝王情感</strong>为落点的双向拉扯剧，典型是《御前雪》；以及偏轻喜的<strong>甜宠宫廷</strong>，如《御膳房密诏》用美食与误会推动感情。</p>
+        <p>从近期更新看，复仇逆袭和朝堂暗线的比重明显上升，剧集更愿意在前三集就抛出身份伏笔，再用人物档案补完动机。古装悬案类则把刑侦结构搬进内廷，靠证据链和验尸细节支撑推理。这类作品对配角信息量要求高，看之前建议先扫一遍人物关系图，避免被位份称呼绕晕。当前值得关注的具体条目包括《凤印薄》《冷宫棋局》《御前雪》《御膳房密诏》以及新上线的《长信宫词》。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-item"><b>宫斗权谋</b>多阵营博弈，靠台词潜台词和站位推进，适合喜欢细读台词的观众。</div>
+        <div class="intro-item"><b>嫔妃成长</b>位份阶梯清晰，每阶段有明确目标，追更节奏感强。</div>
+        <div class="intro-item"><b>帝王情感</b>聚焦君臣与夫妻双重身份，冲突点在信任而非权术。</div>
+        <div class="intro-item"><b>甜宠宫廷</b>轻冲突、快节奏，适合碎片时间单集消费。</div>
+      </div>
+    </section>
+
+    <!-- 2. 精选剧集 -->
+    <section class="section" id="featured">
+      <div class="sec-head">
+        <div>
+          <h2>本周精选剧集</h2>
+          <div class="sub">9 部在更条目，含题材标签、看点与更新状态</div>
+        </div>
+        <a class="more" href="#categories">按分类找 →</a>
+      </div>
+      <div class="card-grid" id="featuredGrid">
+
+        <article class="card" data-keywords="凤印薄 嫔妃成长 宫斗权谋 逆袭">
+          <div class="thumb"><img src="https://picsum.photos/seed/fengyinbo12/400/300" width="400" height="300" loading="lazy" alt="《凤印薄》嫔妃进阶剧集封面"><span class="badge">在更</span></div>
+          <div class="card-body">
+            <h3><a href="#updates">凤印薄</a></h3>
+            <div class="card-tags"><span class="tag">嫔妃成长</span><span class="tag gold">权谋</span><span class="tag">逆袭</span></div>
+            <p class="card-desc">从浣衣局宫女到执掌凤印，主线用六次位份跃迁串起，每集结尾留一个具体把柄，适合喜欢看主角主动出招的观众。</p>
+            <div class="card-meta"><span>更新至 12 集</span><span class="score">4.7</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="冷宫棋局 宫斗权谋 朝堂暗线 档案">
+          <div class="thumb"><img src="https://picsum.photos/seed/lenggongqiju08/400/300" width="400" height="300" loading="lazy" alt="《冷宫棋局》冷宫权谋剧集封面"><span class="badge">高分</span></div>
+          <div class="card-body">
+            <h3><a href="#updates">冷宫棋局</a></h3>
+            <div class="card-tags"><span class="tag">宫斗权谋</span><span class="tag">朝堂暗线</span><span class="tag gold">群像</span></div>
+            <p class="card-desc">被废皇后借冷宫为棋盘反向布局，配角各有独立目的，人物档案已解封两卷，适合愿意对着关系图二刷的观众。</p>
+            <div class="card-meta"><span>更新至 18 集</span><span class="score">4.8</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="御前雪 帝王情感 双向 古装">
+          <div class="thumb"><img src="https://picsum.photos/seed/yuqianxue06/400/300" width="400" height="300" loading="lazy" alt="《御前雪》帝王情感线剧集封面"><span class="badge">口碑</span></div>
+          <div class="card-body">
+            <h3><a href="#updates">御前雪</a></h3>
+            <div class="card-tags"><span class="tag">帝王情感</span><span class="tag">双向拉扯</span><span class="tag">古装</span></div>
+            <p class="card-desc">女官与皇帝在奏折批红间互相试探，冲突来自君臣身份与私人信任的错位，台词密度高，节奏偏慢但耐看。</p>
+            <div class="card-meta"><span>更新至 14 集</span><span class="score">4.6</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="御膳房密诏 甜宠宫廷 美食 轻喜">
+          <div class="thumb"><img src="https://picsum.photos/seed/yushanfang21/400/300" width="400" height="300" loading="lazy" alt="《御膳房密诏》美食甜宠剧集封面"><span class="badge">轻喜</span></div>
+          <div class="card-body">
+            <h3><a href="#updates">御膳房密诏</a></h3>
+            <div class="card-tags"><span class="tag">甜宠宫廷</span><span class="tag gold">美食</span><span class="tag">轻喜</span></div>
+            <p class="card-desc">御厨用一道菜化解一次宫闱危机，单元结构清晰，单集可独立观看，适合碎片时间下饭，不用记复杂人物线。</p>
+            <div class="card-meta"><span>更新至 22 集</span><span class="score">4.4</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="长信宫词 古装悬案 验尸 内廷">
+          <div class="thumb"><img src="https://picsum.photos/seed/changxingongci03/400/300" width="400" height="300" loading="lazy" alt="《长信宫词》内廷悬案剧集封面"><span class="badge">新剧</span></div>
+          <div class="card-body">
+            <h3><a href="#updates">长信宫词</a></h3>
+            <div class="card-tags"><span class="tag">古装悬案</span><span class="tag">验尸</span><span class="tag gold">推理</span></div>
+            <p class="card-desc">女仵作进入长信宫查一桩香料中毒案，每两集结一个案子，证据链完整，适合喜欢边看边推理的观众。</p>
+            <div class="card-meta"><span>更新至 6 集</span><span class="score">4.5</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="锦绣阶前 宅斗家事 主母 掌家">
+          <div class="thumb"><img src="https://picsum.photos/seed/jinxiujieqian09/400/300" width="400" height="300" loading="lazy" alt="《锦绣阶前》宅斗掌家剧集封面"><span class="badge">在更</span></div>
+          <div class="card-body">
+            <h3><a href="#updates">锦绣阶前</a></h3>
+            <div class="card-tags"><span class="tag">宅斗家事</span><span class="tag">掌家</span><span class="tag">主母</span></div>
+            <p class="card-desc">庶女接掌中馈后与各房周旋，账目、田产、婚约三条线并行，看点在于每次对账都能揪出一个内鬼。</p>
+            <div class="card-meta"><span>更新至 16 集</span><span class="score">4.3</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="昭仪归途 复仇逆袭 身份反转 宫斗">
+          <div class="thumb"><img src="https://picsum.photos/seed/zhaoyiguitou15/400/300" width="400" height="300" loading="lazy" alt="《昭仪归途》复仇逆袭剧集封面"><span class="badge">热议</span></div>
+          <div class="card-body">
+            <h3><a href="#updates">昭仪归途</a></h3>
+            <div class="card-tags"><span class="tag">复仇逆袭</span><span class="tag gold">身份反转</span><span class="tag">宫斗</span></div>
+            <p class="card-desc">假死多年的昭仪换名回宫，用旧日人脉逐个拆解当年构陷者，前三集就把动机交代清楚，反转不拖沓。</p>
+            <div class="card-meta"><span>更新至 10 集</span><span class="score">4.5</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="凤仪天下录 朝堂暗线 权谋 群像">
+          <div class="thumb"><img src="https://picsum.photos/seed/fengyitianxia04/400/300" width="400" height="300" loading="lazy" alt="《凤仪天下录》朝堂权谋剧集封面"><span class="badge">长线</span></div>
+          <div class="card-body">
+            <h3><a href="#updates">凤仪天下录</a></h3>
+            <div class="card-tags"><span class="tag">朝堂暗线</span><span class="tag">权谋</span><span class="tag">群像</span></div>
+            <p class="card-desc">以六部换血为背景，后宫与前朝互为筹码，信息量大，建议配合人物档案一起看，适合喜欢琢磨派系的观众。</p>
+            <div class="card-meta"><span>更新至 20 集</span><span class="score">4.6</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keywords="椒房记事 嫔妃成长 日常 群像">
+          <div class="thumb"><img src="https://picsum.photos/seed/jiaofangjishi11/400/300" width="400" height="300" loading="lazy" alt="《椒房记事》后宫日常群像剧集封面"><span class="badge">治愈</span></div>
+          <div class="card-body">
+            <h3><a href="#updates">椒房记事</a></h3>
+            <div class="card-tags"><span class="tag">嫔妃成长</span><span class="tag">后宫日常</span><span class="tag">群像</span></div>
+            <p class="card-desc">以低位嫔妃视角写后宫日常，冲突强度低但细节扎实，服化道与起居规矩考据用心，适合想轻松看人物关系的观众。</p>
+            <div class="card-meta"><span>更新至 24 集</span><span class="score">4.2</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3. 分集更新 -->
+    <section class="section" id="updates">
+      <div class="sec-head">
+        <div>
+          <h2>最新更新与动态</h2>
+          <div class="sub">11 条具体条目动态，按上线时间排列</div>
+        </div>
+      </div>
+      <ul class="upd-list">
+        <li><span class="time">11-29 20:00</span><span class="name"><a href="#featured">凤印薄</a> <span class="note">第 12 集上线，贵妃册封礼出现伪造玉牒</span></span><span class="pill">新集</span></li>
+        <li><span class="time">11-29 18:30</span><span class="name"><a href="#featured">冷宫棋局</a> <span class="note">人物档案第二卷解封，补完冷宫守门人身份</span></span><span class="pill">档案</span></li>
+        <li><span class="time">11-29 15:00</span><span class="name"><a href="#featured">长信宫词</a> <span class="note">第 5—6 集上线，香料中毒案结案</span></span><span class="pill">新集</span></li>
+        <li><span class="time">11-28 21:00</span><span class="name"><a href="#featured">御前雪</a> <span class="note">第 14 集上线，女官被外放，主线转入地方线</span></span><span class="pill">新集</span></li>
+        <li><span class="time">11-28 19:40</span><span class="name"><a href="#featured">昭仪归途</a> <span class="note">第 10 集上线，旧日侍女身份曝光</span></span><span class="pill">新集</span></li>
+        <li><span class="time">11-28 12:00</span><span class="name">冬季档片单 <span class="note">6 部宫廷短剧定档，含《玉阶辞》《内廷司录》</span></span><span class="pill">档期</span></li>
+        <li><span class="time">11-27 20:10</span><span class="name"><a href="#featured">御膳房密诏</a> <span class="note">第 22 集上线，单元案「冷淘宴」完结</span></span><span class="pill">新集</span></li>
+        <li><span class="time">11-27 16:00</span><span class="name"><a href="#featured">锦绣阶前</a> <span class="note">第 16 集上线，田产账目出现第三本暗账</span></span><span class="pill">新集</span></li>
+        <li><span class="time">11-26 21:30</span><span class="name"><a href="#featured">凤仪天下录</a> <span class="note">第 20 集上线，六部换血线收束</span></span><span class="pill">新集</span></li>
+        <li><span class="time">11-26 14:00</span><span class="name"><a href="#featured">椒房记事</a> <span class="note">第 24 集上线，起居注考据特辑同步放出</span></span><span class="pill">新集</span></li>
+        <li><span class="time">11-25 20:00</span><span class="name">剧评专栏 <span class="note">《冷宫棋局》反派对位分析更新，附 3 组关键台词对照</span></span><span class="pill">专栏</span></li>
+      </ul>
+    </section>
+
+    <!-- 4. 分类入口 -->
+    <section class="section" id="categories">
+      <div class="sec-head">
+        <div>
+          <h2>按类型与档案找剧</h2>
+          <div class="sub">8 个分类入口，点击跳转到对应剧集与档案</div>
+        </div>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-item" href="#featured"><b>宫斗权谋</b><span>多阵营对弈，42 部在库</span></a>
+        <a class="cat-item" href="#featured"><b>嫔妃成长</b><span>位份阶梯与进阶主线，36 部</span></a>
+        <a class="cat-item" href="#featured"><b>帝王情感</b><span>君臣与夫妻双重身份，28 部</span></a>
+        <a class="cat-item" href="#featured"><b>朝堂暗线</b><span>前朝后宫互为筹码，24 部</span></a>
+        <a class="cat-item" href="#featured"><b>复仇逆袭</b><span>身份反转与旧案翻盘，31 部</span></a>
+        <a class="cat-item" href="#featured"><b>宅斗家事</b><span>掌家、账目与婚约博弈，19 部</span></a>
+        <a class="cat-item" href="#featured"><b>古装悬案</b><span>内廷命案与证据链推进，17 部</span></a>
+        <a class="cat-item" href="#featured"><b>甜宠宫廷</b><span>单元轻喜，单集可看，22 部</span></a>
+      </div>
+    </section>
+
+    <!-- 5. 深度解析 -->
+    <section class="section deep" id="deepdive">
+      <div class="sec-head">
+        <div>
+          <h2>深度解析：宫廷短剧怎么看出差别</h2>
+          <div class="sub">类型差异、叙事结构与你该盯住的评判维度</div>
+        </div>
+      </div>
+
+      <h3>宫斗权谋与嫔妃成长，写法完全不同</h3>
+      <p>宫斗权谋的推进单位是「局」，一集通常围绕一次设局与拆局展开，人物动机藏在台词缝隙里，像《冷宫棋局》里守门人一句问安都能是伏笔。嫔妃成长的推进单位则是「位份」，主角每升一级，可获得的信息与行动权限随之变化，《凤印薄》把六次跃迁写成六个阶段目标，追更时能清楚知道自己看到哪一步。两者的观剧门槛不同：前者需要记阵营，后者只需记阶梯。</p>
+
+      <h3>复仇逆袭类要盯「动机是否前置」</h3>
+      <p>身份反转剧最常见的失手，是把复仇理由拖到中段才交代，导致前几集人物行为缺乏依据。判断方法很直接：</p>
+      <ul>
+        <li>前三集是否明确给出<strong>旧案现场</strong>，并至少点名一个构陷者；</li>
+        <li>主角回宫后的第一个动作，是否直接服务于翻案目标，而非偶然撞见；</li>
+        <li>反派是否拥有独立诉求，而不只是「为了害人而害人」。</li>
+      </ul>
+      <p>《昭仪归途》在这三点上做得比较干净，假死设定在第一集就交代，后续拆解靠的是旧日人脉而非新获得的金手指，可信度更高。</p>
+
+      <h3>古装悬案看证据链，不看凶手是谁</h3>
+      <p>把刑侦结构搬进内廷的作品，真正决定品质的是验尸与物证环节是否经得起回看。《长信宫词》每两集结一个案子，香料来源、器皿残留、值守记录三条线都给了明确交代，观众可以自己推。反过来，如果某部剧的破案关键只靠主角一句「我觉得不对」，那基本可以判断为披着悬案皮的宅斗。</p>
+
+      <h3>甜宠宫廷与宅斗家事，其实各有硬要求</h3>
+      <p>轻喜单元剧的难点是每集都要有独立的小冲突与收束，《御膳房密诏》用一道菜对应一次危机，结构清晰，适合碎片时间。宅斗家事则对细节密度要求更高，《锦绣阶前》的对账戏每场都能揪出内鬼，靠的是账目、田产、婚约三条线始终并行，而不是单纯靠嘴仗。选剧时按自己能投入的注意力来定，比按热度定更靠谱。</p>
+    </section>
+
+    <!-- 6. 观剧指南 -->
+    <section class="section" id="guide">
+      <div class="sec-head">
+        <div>
+          <h2>观剧路径与挑选顺序</h2>
+          <div class="sub">第一次接触宫廷短剧，可以按这五步走</div>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><b>先定投入时间。</b>只有碎片时间，从《御膳房密诏》这类单元轻喜入手，单集独立不牵连；能连续追 3 集以上，再考虑权谋长线。</li>
+        <li><b>再定是否需要记人物。</b>怕记名字就先看《凤印薄》，主线单一、阶梯清晰；愿意对着关系图看，再进《冷宫棋局》《凤仪天下录》。</li>
+        <li><b>用前三集做判断。</b>看动机是否前置、配角是否有独立目的、每集结尾是否留具体把柄，三点都成立再续追。</li>
+        <li><b>同类型横向比较。</b>同为复仇逆袭，《昭仪归途》靠旧人脉拆局；同为悬案，《长信宫词》靠物证链。比较维度固定在动机与证据，比单看评分有效。</li>
+        <li><b>最后补人物档案。</b>位份称呼、家族关系、前朝派系都在档案里，读一遍能明显降低后续观剧的理解成本。</li>
+      </ol>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section faq" id="faq">
+      <div class="sec-head">
+        <div>
+          <h2>常见问答</h2>
+          <div class="sub">6 个真实搜索里最常出现的宫廷短剧问题</div>
+        </div>
+      </div>
+
+      <details>
+        <summary>宫廷短剧一般多久更新一次？</summary>
+        <div class="ans">主流节奏是每周双更，如《凤印薄》固定在周一、周四各更新一集；新剧首播通常安排在周二或周五。也有像《御膳房密诏》这样以单元结案为节点、集中放出的排法。追更前先看剧集页标注的更新日，比按平台首页推荐更准确。</div>
+      </details>
+
+      <details>
+        <summary>宫斗权谋和宅斗家事有什么区别？</summary>
+        <div class="ans">宫斗权谋的战场在后宫与前朝，争夺的是位份、圣心与派系话语权，冲突强度高、阵营多；宅斗家事的战场在一府之内，争夺的是掌家权、田产与婚约，冲突更细碎，靠账目和人情推进。前者需要记阵营，后者需要记亲属关系。</div>
+      </details>
+
+      <details>
+        <summary>第一次接触宫廷短剧，从哪一部开始看比较好？</summary>
+        <div class="ans">想低门槛入门，先看《御膳房密诏》，单元结构、单集可看；想体验完整的位份进阶，从《凤印薄》开始，主线单一、阶段目标清晰；对推理有兴趣，直接进《长信宫词》，两集一个案子，不必担心被长线伏笔拖住。</div>
+      </details>
+
+      <details>
+        <summary>复仇逆袭类的剧，评判标准通常是什么？</summary>
+        <div class="ans">主要看三点：动机是否在前三集交代清楚、主角翻案手段是否来自既有资源而非凭空金手指、反派是否拥有独立诉求。三点都成立，剧情反转才站得住；如果破局全靠巧合或突然出现的贵人，中后段通常会失控。</div>
+      </details>
+
+      <details>
+        <summary>《冷宫棋局》和《凤仪天下录》哪个更适合先看？</summary>
+        <div class="ans">《冷宫棋局》以冷宫为棋盘、主线集中在反布局，人物数量相对可控，适合先看；《凤仪天下录》以六部换血为背景，前朝后宫互为筹码，信息密度更高，建议先读人物档案再进正片。两部都偏群像，但前者的理解成本更低。</div>
+      </details>
+
+      <details>
+        <summary>古装悬案里的验尸和物证，值得细看吗？</summary>
+        <div class="ans">值得。《长信宫词》这类作品的破案关键往往压在香料残留、器皿与值守记录上，回看时能发现前面已经埋好线索。如果一部剧的破案只靠主角直觉或凶手自白，说明它更接近宅斗，不必按推理剧的期待去追。</div>
+      </details>
+    </section>
+
+    <!-- 8. 观众评论 -->
+    <section class="section" id="comments">
+      <div class="sec-head">
+        <div>
+          <h2>观众评论</h2>
+          <div class="sub">15 条来自社区的观剧反馈，含中性评价</div>
+        </div>
+      </div>
+      <div class="cmt-grid">
+        <div class="cmt"><div class="cmt-head"><span class="avatar">沈</span><span class="nick">沈砚秋</span><span class="when">11-29</span></div><p>《凤印薄》第 12 集那个玉牒伏笔回收得挺干净，前面册封礼上给过一个特写，二刷才发现。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar a2">林</span><span class="nick">林间有鹿</span><span class="when">11-29</span></div><p>《冷宫棋局》的人物档案建议先读，守门人那条线不读档案真的会看漏。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar a3">温</span><span class="nick">温酒煮茶</span><span class="when">11-28</span></div><p>《御前雪》节奏偏慢，但我喜欢这种台词密度，奏折批红那段来回看了两遍。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar a4">顾</span><span class="nick">顾长风</span><span class="when">11-28</span></div><p>《长信宫词》两集一个案子挺舒服，香料中毒案证据链完整，能自己推。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar a5">苏</span><span class="nick">苏子衿</span><span class="when">11-28</span></div><p>《昭仪归途》动机前置做得好，前三集就交代清楚了，不拖。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar a6">裴</span><span class="nick">裴照</span><span class="when">11-27</span></div><p>《御膳房密诏》适合吃饭看，单集独立，不用记那么多名字。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">陆</span><span class="nick">陆时雨</span><span class="when">11-27</span></div><p>《锦绣阶前》对账戏是真的细，第三次暗账出现的时候我起鸡皮疙瘩了。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar a2">谢</span><span class="nick">谢明烛</span><span class="when">11-27</span></div><p>《凤仪天下录》信息量太大，我第一遍完全没分清六部谁是谁，读了关系图才好点。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar a3">白</span><span class="nick">白鹭洲</span><span class="when">11-26</span></div><p>《椒房记事》考据确实用心，起居规矩那块看得出做了功课，就是冲突弱了点。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar a4">江</span><span class="nick">江照月</span><span class="when">11-26</span></div><p>不太喜欢《御前雪》的感情线推进速度，感觉中期有点原地打转，后面再观望。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar a5">韩</span><span class="nick">韩知微</span><span class="when">11-26</span></div><p>复仇逆袭里《昭仪归途》算克制的一部，没有突然冒出来的贵人，靠旧人脉拆局合理。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar a6">卫</span><span class="nick">卫无咎</span><span class="when">11-25</span></div><p>《冷宫棋局》里我最喜欢的是那个不站队的老太监，戏份不多但每次都推动剧情。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar">宋</span><span class="nick">宋拾遗</span><span class="when">11-25</span></div><p>《凤印薄》六次位份跃迁这个结构挺好，追更时知道自己在哪一步。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar a2">叶</span><span class="nick">叶朴之</span><span class="when">11-24</span></div><p>《长信宫词》器皿残留那条线埋得不错，第 3 集给过镜头，第 6 集才用上。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar a3">程</span><span class="nick">程昼</span><span class="when">11-24</span></div><p>整体来说短剧的服化道比两年前进步明显，但有些剧的台词还是太现代，出戏。</p></div>
+      </div>
+    </section>
+
+    <!-- 9. 相关资讯 -->
+    <section class="section" id="news">
+      <div class="sec-head">
+        <div>
+          <h2>相关资讯</h2>
+          <div class="sub">6 条近期动态，含档期、规则与社区讨论焦点</div>
+        </div>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/dongji-dangqi07/600/400" width="600" height="400" loading="lazy" alt="冬季档宫廷短剧定档片单配图">
+          <div>
+            <div class="date">2026-11-28</div>
+            <h3><a href="#updates">冬季档 6 部宫廷短剧定档，《玉阶辞》定于 12 月 5 日首播</a></h3>
+            <p>除《玉阶辞》外，《内廷司录》《金错刀》等同步公布首播日，其中三部采用双更排播。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/lenggong-dangan22/600/400" width="600" height="400" loading="lazy" alt="《冷宫棋局》人物档案解封配图">
+          <div>
+            <div class="date">2026-11-29</div>
+            <h3><a href="#featured">《冷宫棋局》人物档案第二卷解封，补完冷宫守门人前史</a></h3>
+            <p>档案新增 14 条人物关系与 3 段旧案记录，解释了守门人为何在关键节点选择沉默。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/fengyinbo-yudie19/600/400" width="600" height="400" loading="lazy" alt="《凤印薄》贵妃册封礼剧照配图">
+          <div>
+            <div class="date">2026-11-29</div>
+            <h3><a href="#updates">《凤印薄》第 12 集上线，贵妃册封礼出现伪造玉牒</a></h3>
+            <p>本集回收前三集埋下的玉牒伏笔，主线首次把矛盾指向礼部，后续将转入前朝线。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/changxin-jiean13/600/400" width="600" height="400" loading="lazy" alt="《长信宫词》香料中毒案结案配图">
+          <div>
+            <div class="date">2026-11-29</div>
+            <h3><a href="#updates">《长信宫词》香料中毒案结案，第 5—6 集同步上线</a></h3>
+            <p>案件通过器皿残留与值守记录锁定真凶，女仵作与内廷司的配合方式成为社区讨论焦点。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/duanju-guize30/600/400" width="600" height="400" loading="lazy" alt="短剧单集时长与排播规则调整配图">
+          <div>
+            <div class="date">2026-11-27</div>
+            <h3><a href="#deepdive">多部宫廷短剧调整单集时长，12 分钟以上作品占比上升</a></h3>
+            <p>排播方将部分权谋向作品单集延长至 12—15 分钟，以容纳更多阵营对话，观众反馈分化。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zhaoyi-taolun26/600/400" width="600" height="400" loading="lazy" alt="《昭仪归途》复仇动机讨论配图">
+          <div>
+            <div class="date">2026-11-26</div>
+            <h3><a href="#comments">社区讨论：《昭仪归途》的复仇动机是否交代得足够早</a></h3>
+            <p>多数观众认可前三集给出旧案现场的处理，也有观点认为构陷者名单展开过快、缺少悬念。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10. 相关推荐 -->
+    <section class="section" id="related">
+      <div class="sec-head">
+        <div>
+          <h2>延伸方向推荐</h2>
+          <div class="sub">8 个具体方向，按题材与结构延伸</div>
+        </div>
+      </div>
+      <div class="rec-tags">
+        <a href="#featured">冷宫反布局叙事 <span class="n">权谋</span></a>
+        <a href="#featured">位份阶梯式进阶 <span class="n">成长</span></a>
+        <a href="#featured">奏折批红对手戏 <span class="n">情感</span></a>
+        <a href="#featured">单元结案式悬案 <span class="n">推理</span></a>
+        <a href="#featured">账目对账宅斗 <span class="n">家事</span></a>
+        <a href="#featured">假死换名回宫 <span class="n">逆袭</span></a>
+        <a href="#featured">六部换血前朝线 <span class="n">朝堂</span></a>
+        <a href="#featured">起居规矩考据向 <span class="n">日常</span></a>
+      </div>
+    </section>
+
+    <!-- 11. 补充：榜单 + 时间线 -->
+    <section class="section" id="board">
+      <div class="sec-head">
+        <div>
+          <h2>社区口碑榜与档案时间线</h2>
+          <div class="sub">本周评分前五，以及近期档案解封节点</div>
+        </div>
+      </div>
+      <div class="duo">
+        <div>
+          <ol class="board">
+            <li><span class="no">1</span><span class="nm">冷宫棋局</span><span class="sc">4.8</span></li>
+            <li><span class="no">2</span><span class="nm">凤印薄</span><span class="sc">4.7</span></li>
+            <li><span class="no">3</span><span class="nm">御前雪</span><span class="sc">4.6</span></li>
+            <li><span class="no">4</span><span class="nm">凤仪天下录</span><span class="sc">4.6</span></li>
+            <li><span class="no">5</span><span class="nm">长信宫词</span><span class="sc">4.5</span></li>
+          </ol>
+        </div>
+        <div>
+          <ul class="timeline">
+            <li><span class="d">11-29</span><b>《冷宫棋局》档案第二卷</b><span>补完冷宫守门人前史</span></li>
+            <li><span class="d">11-22</span><b>《凤印薄》档案第一卷</b><span>浣衣局旧人关系梳理</span></li>
+            <li><span class="d">11-15</span><b>《长信宫词》内廷司职官表</b><span>含仵作与值守体系说明</span></li>
+            <li><span class="d">11-08</span><b>《凤仪天下录》六部派系图</b><span>标注换血前后关键人选</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右栏：辅助 -->
+  <aside class="col-right" aria-label="辅助信息">
+    <div class="side-card">
+      <h3>热榜 Top 6</h3>
+      <ol class="rank-list">
+        <li><a href="#featured">冷宫棋局</a><span class="hot">4.8</span></li>
+        <li><a href="#featured">凤印薄</a><span class="hot">4.7</span></li>
+        <li><a href="#featured">御前雪</a><span class="hot">4.6</span></li>
+        <li><a href="#featured">凤仪天下录</a><span class="hot">4.6</span></li>
+        <li><a href="#featured">长信宫词</a><span class="hot">4.5</span></li>
+        <li><a href="#featured">昭仪归途</a><span class="hot">4.5</span></li>
+      </ol>
+    </div>
+    <div class="side-card">
+      <h3>正在更新</h3>
+      <ul class="update-stream">
+        <li><span class="t">凤印薄 · 第 12 集</span><span class="m">贵妃册封礼 · 玉牒伏笔</span></li>
+        <li><span class="t">长信宫词 · 第 6 集</span><span class="m">香料中毒案结案</span></li>
+        <li><span class="t">御前雪 · 第 14 集</span><span class="m">女官外放 · 转向地方线</span></li>
+        <li><span class="t">昭仪归途 · 第 10 集</span><span class="m">旧日侍女身份曝光</span></li>
+        <li><span class="t">锦绣阶前 · 第 16 集</span><span class="m">第三本暗账出现</span></li>
+      </ul>
+    </div>
+    <div class="side-card">
+      <h3>档案速查</h3>
+      <div class="rec-tags" style="gap:7px">
+        <a href="#board">守门人前史</a>
+        <a href="#board">浣衣局旧人</a>
+        <a href="#board">内廷司职官</a>
+        <a href="#board">六部派系</a>
+      </div>
+    </div>
+  </aside>
+
+</div>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <div class="fb-name">妃射不可首页</div>
+      <p>专注古装宫廷短剧的条目收录与观剧辅助，按集更新、附人物档案与类型解析，帮助观众按投入时间与注意力挑选合适的剧。</p>
+      <p style="font-size:12px;color:#b79aa8;">站内剧名、评分与更新信息为社区整理内容，具体以发行方公布为准。</p>
+    </div>
+    <div class="foot-col">
+      <h4>题材频道</h4>
+      <ul>
+        <li><a href="#featured">宫斗权谋</a></li>
+        <li><a href="#featured">嫔妃成长</a></li>
+        <li><a href="#featured">帝王情感</a></li>
+        <li><a href="#featured">朝堂暗线</a></li>
+        <li><a href="#featured">复仇逆袭</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>内容栏目</h4>
+      <ul>
+        <li><a href="#updates">分集更新</a></li>
+        <li><a href="#categories">分类入口</a></li>
+        <li><a href="#deepdive">深度解析</a></li>
+        <li><a href="#guide">观剧指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>社区</h4>
+      <ul>
+        <li><a href="#comments">观众评论</a></li>
+        <li><a href="#news">相关资讯</a></li>
+        <li><a href="#board">口碑榜</a></li>
+        <li><a href="#related">延伸推荐</a></li>
+        <li><a href="#overview">题材概览</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 妃射不可首页 · 内容整理与社区讨论</span>
+    <span>剧集条目共 168 部 · 分集记录 2,340 条 · 数据按周更新</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('siteSearch');
+  var feedback = document.getElementById('searchFeedback');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#featuredGrid .card'));
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main .section'));
+
+  function resetSections(){
+    sections.forEach(function(s){ s.style.display = ''; });
+  }
+
+  function search(){
+    var q = (input.value || '').trim().toLowerCase();
+    if(!q){
+      resetSections();
+      cards.forEach(function(c){ c.style.display = ''; });
+      feedback.textContent = '';
+      return;
+    }
+    var hits = 0;
+    resetSections();
+    cards.forEach(function(c){
+      var text = (c.textContent + ' ' + (c.getAttribute('data-keywords') || '')).toLowerCase();
+      var ok = text.indexOf(q) !== -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) hits++;
+    });
+    if(hits === 0){
+      cards.forEach(function(c){ c.style.display = 'none'; });
+      feedback.textContent = '未找到与「' + input.value.trim() + '」匹配的剧集条目，可试试「宫斗」「悬案」「凤印薄」等关键词。';
+    } else {
+      feedback.textContent = '在精选剧集中找到 ' + hits + ' 条与「' + input.value.trim() + '」相关的条目。';
+    }
+  }
+
+  if(input){
+    input.addEventListener('input', search);
+    input.addEventListener('search', search);
+  }
+
+  var subBtn = document.getElementById('subBtn');
+  if(subBtn){
+    subBtn.addEventListener('click', function(){
+      var on = subBtn.getAttribute('data-on') === '1';
+      subBtn.setAttribute('data-on', on ? '0' : '1');
+      subBtn.textContent = on ? '追更订阅' : '已订阅追更';
+      subBtn.style.background = on ? '#7b1e3f' : '#2f6b4f';
+    });
+  }
+})();
+</script>
+
+</body>
+  </html>
